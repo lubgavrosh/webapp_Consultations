@@ -13,7 +13,7 @@ Temat 5 · Zespół 5 · grupa LB1
 
 Aplikacja webowa, w której student wyszukuje wolny termin konsultacji, zapisuje się na niego i może zrezygnować z wizyty, a prowadzący udostępnia terminy (data, godzina, sala lub link, limit miejsc).
 
-Stan na L6: szkielet aplikacji – ekran startowy z nawigacją, lista terminów ze szczegółami, formularz zapisu z podstawową walidacją oraz ekrany „Moje zapisy” i „Terminy prowadzącego” (jeszcze puste).
+Stan na K2: ekran startowy, lista 14 terminów wczytywana z JSON, szczegóły wybierane po id i formularz zapisu, każdy ekran z własnym adresem (`#terminy`, `#szczegoly?id=6`, `#zapis?id=6`). Walidacja i zapis formularza, „Moje zapisy” oraz „Terminy prowadzącego” – do L8 (16.12).
 
 ## Technologia
 
@@ -33,12 +33,12 @@ cd D:\webapp_Consultations\app
 py -3.13 -m http.server 8000
 ```
 
-Następnie otwórz http://localhost:8000. (Aplikacja wczytuje plik JSON, więc nie działa po otwarciu `index.html` bezpośrednio z dysku.)
+Następnie otwórz http://localhost:8000 (nie `[::]`). (Aplikacja wczytuje plik JSON, więc nie działa po otwarciu `index.html` bezpośrednio z dysku.)
 
 ## Struktura
 
 ```text
-app/      kod aplikacji (index.html, style.css, app.js, dane/terminy.json)
+app/      kod aplikacji (index.html, style.css, app.js, dane/terminy.json, img/)
 docs/     dokumentacja w PDF
 ```
 
