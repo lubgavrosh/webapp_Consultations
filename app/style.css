@@ -39,3 +39,8 @@ label{display:block;font-weight:700;margin:14px 0 4px}
 input[type=text]{width:100%;padding:10px;border:1px solid #6b7580;border-radius:6px;font:inherit}
 .err{color:#9b1c1c;font-weight:600;margin:4px 0 0}
 .note{color:var(--muted)}
+.ok{background:#e7f4ea;border:1px solid #2f7d5b;color:#1d5a3c;font-weight:600;border-radius:6px;padding:10px 14px}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 16px;align-items:end;margin-bottom:16px}
+input[type=date],select{width:100%;padding:10px;border:1px solid #6b7580;border-radius:6px;font:inherit;background:#fff;min-height:44px}
+.chk{display:flex;align-items:center;gap:8px;font-weight:400;min-height:44px}
+.chk input{width:20px;height:20px}
