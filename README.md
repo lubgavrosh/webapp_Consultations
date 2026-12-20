@@ -13,7 +13,25 @@ Temat 5 · Zespół 5 · grupa LB1
 
 Aplikacja webowa, w której student wyszukuje wolny termin konsultacji, zapisuje się na niego i może zrezygnować z wizyty, a prowadzący udostępnia terminy (data, godzina, sala lub link, limit miejsc).
 
-Stan na K2: ekran startowy, lista 14 terminów wczytywana z JSON, szczegóły wybierane po id i formularz zapisu, każdy ekran z własnym adresem (`#terminy`, `#szczegoly?id=6`, `#zapis?id=6`). Walidacja i zapis formularza, „Moje zapisy” oraz „Terminy prowadzącego” – do L8 (16.12).
+Funkcje:
+
+- **Student:** lista terminów z filtrami (szukaj, prowadzący, data, tylko wolne), szczegóły terminu, logowanie (imię i numer albumu), zapis z walidacją, „Moje zapisy” z rezygnacją.
+- **Prowadzący:** logowanie kodem dostępu, lista własnych terminów z zapisanymi studentami, dodawanie terminu (data, godziny, sala lub online, limit miejsc) z walidacją, usuwanie własnych dodanych terminów.
+- **Role:** ekrany prowadzącego są dostępne tylko po zalogowaniu jako prowadzący, a zapis na termin i „Moje zapisy” tylko dla studenta. Prowadzący dodaje terminy wyłącznie na swoje nazwisko.
+- Każdy ekran ma własny adres (`#terminy`, `#szczegoly?id=6`, `#zapis?id=6`, `#moje`, `#prowadzacy`, `#dodaj`), działa odświeżanie i przycisk Wstecz.
+- Terminy, które już minęły, nie są pokazywane na liście i nie można się na nie zapisać.
+
+Zapisy, zalogowane konto, dodane terminy i usunięte terminy z pliku są przechowywane w `localStorage` przeglądarki (klucze `konsultacje_user`, `konsultacje_zapisy`, `konsultacje_terminy`, `konsultacje_odwolane`). Nie ma serwera ani bazy danych, więc dane są widoczne tylko w tej jednej przeglądarce, a plik `terminy.json` nie jest zmieniany. Logowanie jest uproszczone: student podaje imię i numer albumu, prowadzący wybiera siebie z listy i wpisuje kod dostępu z pliku `app/dane/prowadzacy.json`. To symulacja na potrzeby projektu, a nie prawdziwe zabezpieczenie (kody są w pliku dostępnym dla przeglądarki).
+
+Konta demonstracyjne prowadzących:
+
+| Prowadzący | Kod dostępu |
+|---|---|
+| dr Anna Nowak | `nowak2027` |
+| mgr Piotr Lis | `lis2027` |
+| mgr inż. Aleksandra Olszyńska | `olszynska2027` |
+| prof. Marek Zieliński | `zielinski2027` |
+| dr inż. Ewa Kaczmarek | `kaczmarek2027` |
 
 ## Technologia
 
